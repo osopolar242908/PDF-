@@ -1,0 +1,19 @@
+MIS PDF — cómo instalarla
+=========================
+
+1. En GitHub crea un repositorio NUEVO y público, llamado por ejemplo: pdf
+2. Entra al repositorio → Add file → Upload files.
+3. Arrastra TODOS los archivos de esta carpeta (son 9, incluido .nojekyll,
+   que puede estar oculto). Si tu celular no muestra .nojekyll, no pasa nada:
+   la app igual funciona.
+4. Commit changes.
+5. Settings → Pages → Source: "Deploy from a branch" → Branch: main / (root) → Save.
+6. Espera 1 o 2 minutos y abre el enlace que te da GitHub.
+7. En Chrome: menú (⋮) → "Agregar a la pantalla principal".
+
+Para actualizarla después: subes de nuevo index.html y sw.js encima de los
+viejos. La app se actualiza sola la próxima vez que la abras con internet.
+
+Nota: los archivos pdf.min.js, pdf.worker.min.js y pdf-lib.min.js son las
+librerías que leen y arman los PDF. Pesan, pero se descargan una sola vez y
+después la app funciona sin internet.
